@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "codex-desktop",
+  "version": "0.1.0",
+  "identifier": "com.eve.codex-desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Codex",
+        "width": 1180,
+        "height": 820,
+        "minWidth": 760,
+        "minHeight": 560,
+        "theme": null,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb", "appimage"],
+    "shortDescription": "Codex coding agent desktop client",
+    "longDescription": "Local desktop client for the Codex coding agent. Starts the locally installed `codex` CLI, shows the agent's thinking, commands and answers in real time, and needs no ChatGPT account or API key when the local CLI is configured with a model provider.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  }
+}
