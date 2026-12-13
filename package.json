@@ -2,6 +2,8 @@
   "name": "codex-desktop",
   "private": true,
   "version": "0.1.0",
+  "description": "Desktop client for the Codex coding agent",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

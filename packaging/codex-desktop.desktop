@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Codex
+GenericName=AI Coding Agent
+Comment=Codex coding agent desktop client
+Exec=codex-desktop %u
+Icon=codex-desktop
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=codex-desktop
+Keywords=codex;ai;coding;agent;
